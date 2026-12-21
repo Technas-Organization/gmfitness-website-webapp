@@ -16,6 +16,7 @@ const FORMULES = [
 // Cours collectifs au cabinet de kinésithérapie du Cannet
 const COURS_GROUPE = [
   { day: 'Mardi', slots: ['17h00 · Renforcement musculaire', '18h00 · Pilates', '19h10 · Yoga'] },
+  { day: 'Vendredi', slots: ['17h00 · Gym douce', '18h00 · Pilates', '19h00 · Yoga'] },
   { day: 'Samedi matin', slots: ['09h30 · Renforcement musculaire', '10h30 · Pilates', '11h30 · Yoga'] },
 ];
 
@@ -97,7 +98,7 @@ export default function BookingForm() {
           <div className="groupe reveal">
             <div className="groupe__info">
               <p className="groupe__lead">
-                Pilates, yoga et renforcement musculaire en petit groupe de 3 à 5 personnes, tous niveaux, au cabinet
+                Pilates, yoga, gym douce et renforcement musculaire en petit groupe de 3 à 5 personnes, tous niveaux, au cabinet
                 de kinésithérapie du Cannet.
               </p>
               <p className="groupe__address">📍 631 avenue du Général de Gaulle, 06110 Le Cannet</p>
