@@ -4,12 +4,13 @@ import { FaWhatsapp } from 'react-icons/fa';
 import { LuPhone } from 'react-icons/lu';
 
 /**
- * Tarifs du coaching à domicile et réservation directe
+ * Tarifs (services à la personne, Avance immédiate) et réservation directe
  */
+// Prix réels facturés par séance selon la fréquence ; le client paie la moitié après crédit d'impôt (services à la personne)
 const FORMULES = [
-  { id: 'unite', label: "Séance à l'unité", sessions: 1, perSession: 70 },
-  { id: 'forfait-5', label: 'Forfait 5 séances', sessions: 5, perSession: 60 },
-  { id: 'forfait-10', label: 'Forfait 10 séances', sessions: 10, perSession: 50, featured: true },
+  { id: 'freq-1', label: '1 séance / semaine', perSession: 100 },
+  { id: 'freq-2', label: '2 séances / semaine', perSession: 80 },
+  { id: 'freq-3', label: '3 séances et + / semaine', perSession: 70, featured: true },
 ];
 
 // Cours collectifs au cabinet de kinésithérapie du Cannet
@@ -40,11 +41,12 @@ export default function BookingForm() {
             Réservez votre <span className="text-accent">séance</span>
           </h2>
           <p className="section-subtitle">
-            Coaching individuel à domicile partout sur la Côte d&apos;Azur, ou cours en petit groupe au Cannet.
+            Coaching individuel à domicile partout sur la Côte d&apos;Azur, éligible aux services à la personne, ou cours en
+            petit groupe au Cannet.
           </p>
         </header>
 
-        {/* Formules */}
+        {/* Formules — Services à la personne */}
         <div className="formules mb-10">
           <h3 className="formules__title reveal">Coaching à domicile</h3>
           <div className="grid sm:grid-cols-3 gap-4 lg:gap-6">
@@ -56,18 +58,37 @@ export default function BookingForm() {
                 <header className="formule-card__head">{formule.label}</header>
                 {formule.featured && <p className="formule-card__badge">Le plus avantageux</p>}
                 <p className="formule-card__price">
-                  {euros(formule.perSession)}
-                  <span className="formule-card__unit">/ séance</span>
+                  {euros(formule.perSession / 2)}
+                  <span className="formule-card__unit">/ séance*</span>
                 </p>
                 <p className="formule-card__total">
-                  {formule.sessions > 1
-                    ? `${euros(formule.sessions * formule.perSession)} les ${formule.sessions} séances`
-                    : 'Séance individuelle d’1 heure'}
+                  au lieu de {euros(formule.perSession)} / séance d&apos;1 heure
                 </p>
               </article>
             ))}
           </div>
-          <p className="formules__note">Séances d&apos;1 heure à votre domicile ou en extérieur.</p>
+          <p className="formules__note">
+            * Prix après crédit d&apos;impôt de 50 % (services à la personne), sous réserve des conditions d&apos;éligibilité.
+            Avec l&apos;<a href="#avance-immediate" className="link">Avance immédiate</a>, il est déduit tout de suite :
+            vous ne payez que la moitié. Séances d&apos;1 heure à votre domicile ou en extérieur.
+          </p>
+
+          <aside className="sap-banner reveal" aria-label="Avantage fiscal services à la personne">
+            <img
+              src={`${import.meta.env.BASE_URL}images/logo-sap.jpg`}
+              alt="Logo Services à la personne"
+              width={1626}
+              height={1373}
+              loading="lazy"
+              className="sap-banner__logo"
+            />
+            <p className="sap-banner__pct" aria-hidden="true">50%</p>
+            <p className="sap-banner__text">
+              Des prestations éligibles aux dispositifs de <strong>services à la personne</strong> avec un{' '}
+              <strong className="text-accent">avantage fiscal de 50 %</strong> sur vos dépenses, déduit immédiatement
+              grâce à l&apos;<a href="#avance-immediate" className="link">Avance immédiate</a>.
+            </p>
+          </aside>
         </div>
 
         {/* Cours en petit groupe */}
