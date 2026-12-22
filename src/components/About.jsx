@@ -59,7 +59,7 @@ const About = () => {
               <p>
                 {t(
                   'about.bio.p1',
-                  "Passionné de sport depuis toujours, j'ai fait de ma passion mon métier il y a 8 ans. Diplômé BPJEPS et certifié en nutrition sportive, j'accompagne mes clients avec une approche personnalisée et bienveillante."
+                  "Passionné de sport depuis toujours, j'ai fait de ma passion mon métier en 2020. Diplômé BPJEPS et certifié en nutrition sportive, j'accompagne mes clients avec une approche personnalisée et bienveillante."
                 )}
               </p>
               <p>

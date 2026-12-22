@@ -31,7 +31,7 @@ const Hero = () => {
         <p className="hero__subtitle reveal reveal-delay-2">
           {t(
             'hero.subtitle',
-            "Coach sportif diplômé avec 8+ ans d'expérience. Programmes sur-mesure, suivi nutritionnel et accompagnement holistique pour des résultats durables."
+            "Coach sportif diplômé avec 6+ ans d'expérience. Programmes sur-mesure, suivi nutritionnel et accompagnement holistique pour des résultats durables."
           )}
         </p>
 
@@ -55,7 +55,7 @@ const Hero = () => {
           </div>
           <div>
             <dt className="hero__stat-label">{t('hero.stats.experience', "Années d'expérience")}</dt>
-            <dd className="hero__stat-value m-0">8+</dd>
+            <dd className="hero__stat-value m-0">6+</dd>
           </div>
         </dl>
       </div>
