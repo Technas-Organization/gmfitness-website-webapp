@@ -63,13 +63,9 @@ const About = () => {
                 )}
               </p>
               <p>
-                {t('about.bio.p2', 'Ma philosophie ? ')}
-                <strong className="text-[var(--color-text)]">
-                  {t('about.bio.unique', 'Chaque personne est unique')}
-                </strong>{' '}
                 {t(
-                  'about.bio.p2_continue',
-                  'et mérite un accompagnement sur-mesure. Que vous souhaitiez perdre du poids, gagner en muscle ou simplement vous sentir mieux, nous trouverons ensemble la méthode qui vous convient.'
+                  'about.bio.p2',
+                  'Mon approche : holistique et personnalisée, elle allie performance, bien-être et équilibre mental pour une transformation durable.'
                 )}
               </p>
               <p>
