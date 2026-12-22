@@ -118,7 +118,7 @@ export default function VideoSection() {
         <div className="text-center mt-12 reveal">
           <div className="flex flex-wrap justify-center gap-4">
             <a
-              href="https://www.youtube.com/@Gilson.Mendes-Fitness/featured"
+              href="https://www.youtube.com/@Gilson.Mendes.LandimCoach"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-primary"

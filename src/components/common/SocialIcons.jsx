@@ -53,7 +53,7 @@ export const SocialIcons = ({
     youtube: {
       icon: FaYoutube,
       label: 'YouTube',
-      href: 'https://youtube.com/@Gilson.Mendes-Fitness',
+      href: 'https://www.youtube.com/@Gilson.Mendes.LandimCoach',
       color: 'hover:!bg-red-600 hover:!border-red-600',
       bgColor: 'bg-red-600'
     },
