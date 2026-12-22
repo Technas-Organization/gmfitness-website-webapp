@@ -27,7 +27,7 @@
       "success": "Taux de Réussite"
     },
     "freeSession": {
-      "title": "Séance Découverte Gratuite",
+      "title": "Séance découverte gratuite",
       "description": "Évaluation complète, plan d'entraînement personnalisé et conseils nutrition.",
       "features": {
         "assessment": "Bilan physique complet",
@@ -118,7 +118,7 @@
     "unsure": {
       "title": "Pas sûr du service qui vous convient ?",
       "subtitle": "Discutons de vos objectifs lors d'un appel gratuit de 15 minutes",
-      "cta": "Appel Gratuit"
+      "cta": "Appel gratuit"
     }
   },
   "about": {
@@ -148,14 +148,14 @@
         "items": ["Équilibre corps et esprit en harmonie", "Personnalisation adaptée à vos objectifs", "Transformation durable et bienveillante"]
       }
     },
-    "cta": "Commençons Ensemble"
+    "cta": "Commençons ensemble"
   },
   "contact": {
     "title": "Commençons Votre",
     "titleHighlight": "Transformation",
     "subtitle": "Prêt à atteindre vos objectifs ? Contactez-moi dès maintenant pour une séance découverte gratuite.",
     "form": {
-      "title": "Séance Découverte Gratuite",
+      "title": "Séance découverte gratuite",
       "fields": {
         "name": "Nom complet",
         "email": "Email",
@@ -200,7 +200,7 @@
       "🏆 Atteindre mes objectifs rapidement"
     ],
     "info": {
-      "title": "Informations de Contact",
+      "title": "Informations de contact",
       "location": {
         "title": "Localisation",
         "lines": ["Côte d'Azur", "Déplacements possibles"]
@@ -228,7 +228,7 @@
       }
     },
     "social": {
-      "title": "📱 Réseaux Sociaux",
+      "title": "📱 Réseaux sociaux",
       "description": "Suivez mes conseils et transformations quotidiennes"
     },
     "map": {
@@ -275,7 +275,7 @@
     "sections": {
       "services": "Services",
       "navigation": "Navigation",
-      "connect": "Restez Connecté"
+      "connect": "Restez connecté"
     },
     "newsletter": {
       "description": "Recevez mes conseils fitness et nutrition chaque semaine",
@@ -286,9 +286,9 @@
       "title": "Suivez-moi"
     },
     "legal": {
-      "mentions": "Mentions Légales",
-      "terms": "Conditions Générales", 
-      "privacy": "Politique de Confidentialité",
+      "mentions": "Mentions légales",
+      "terms": "Conditions générales", 
+      "privacy": "Politique de confidentialité",
       "cookies": "Cookies"
     },
     "copyright": "Tous droits réservés.",
@@ -431,13 +431,13 @@
     },
     "navigation": {
       "title": "Navigation",
-      "about": "À Propos",
+      "about": "À propos",
       "services": "Services",
       "contact": "Contact",
       "testimonials": "Témoignages"
     },
     "newsletter": {
-      "title": "Restez Connecté",
+      "title": "Restez connecté",
       "description": "Recevez mes conseils fitness et nutrition chaque semaine",
       "placeholder": "Votre email",
       "submit": "OK",
@@ -445,9 +445,9 @@
     },
     "legal": {
       "copyright": "Tous droits réservés.",
-      "terms": "Mentions Légales",
-      "conditions": "Conditions Générales", 
-      "privacy": "Politique de Confidentialité",
+      "terms": "Mentions légales",
+      "conditions": "Conditions générales", 
+      "privacy": "Politique de confidentialité",
       "cookies": "Cookies"
     },
     "backToTop": "Retour en haut"
@@ -457,7 +457,7 @@
     "titleHighlight": "Transformation",
     "subtitle": "Prêt à atteindre vos objectifs ? Contactez-moi dès maintenant pour une séance découverte gratuite.",
     "form": {
-      "title": "Séance Découverte Gratuite",
+      "title": "Séance découverte gratuite",
       "name": "Nom complet",
       "phone": "Téléphone",
       "email": "Email", 
@@ -489,7 +489,7 @@
       "🏆 Atteindre mes objectifs rapidement"
     ],
     "info": {
-      "title": "Informations de Contact",
+      "title": "Informations de contact",
       "offer": {
         "title": "🎁 Offre Spéciale",
         "description": "Première séance d'évaluation 100% gratuite pour tous les nouveaux clients. Aucun engagement, découvrez ma méthode sans risque !",
@@ -497,7 +497,7 @@
       }
     },
     "social": {
-      "title": "Réseaux Sociaux",
+      "title": "Réseaux sociaux",
       "description": "Suivez mes conseils et découvrez les transformations de mes clients"
     },
     "map": {

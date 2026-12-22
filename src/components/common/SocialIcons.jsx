@@ -25,7 +25,7 @@ export const SocialIcons = ({
     facebook: {
       icon: FaFacebookF,
       label: 'Facebook',
-      href: 'https://www.facebook.com/Gilson.Coach.sportif?mibextid=wwXIfr&rdid=QgqBM7sS9veZaLZg&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1FtFnpwVeu%2F%3Fmibextid%3DwwXIfr%26al_applink_data%3D%257B%2522qpl_join_id%2522%253A%25226D8E0BF6-CEE4-4945-8EE1-0E35C5A73D58%2522%257D%26from_xma_click%3Dxma_e2ee%26tam_xma_content_type%3D2000%26is_fb_content%3Dtrue%26forward%3Dfalse%26ts%3D1754476913124%26pl%3D1',
+      href: 'https://www.facebook.com/Gilson.Coach.sportif',
       color: 'hover:!bg-blue-600 hover:!border-blue-600',
       bgColor: 'bg-blue-600'
     },
@@ -60,7 +60,7 @@ export const SocialIcons = ({
     tiktok: {
       icon: FaTiktok,
       label: 'TikTok',
-      href: 'https://www.tiktok.com/@gilson.coach?_r=1&_d=secCgYIASAHKAESPgo8Ffwa3cTjnC5Bp2IT7%2BzrkDzY8ingcX0oRtElMbDz6nVrFTwLpFUGxXOsRmVzt78V3c5GwlPljCa%2BVuyHGgA%3D&_svg=2&checksum=e90ca44a4e9707a02e8068d3b4f2c816f9b792978f51037839afbc5a35a1b718&item_author_type=1&sec_uid=MS4wLjABAAAAFGtOv8D8wloT4qyM6Dxf1ldLDnQpYrk73ravVLKifkmXiB9nWZ1EawQpcDPmqalX&sec_user_id=MS4wLjABAAAAFGtOv8D8wloT4qyM6Dxf1ldLDnQpYrk73ravVLKifkmXiB9nWZ1EawQpcDPmqalX&share_app_id=1233&share_author_id=7334072145071277089&share_link_id=A87E8DF8-A5D9-4ABC-8AF2-20F5FBF2FC00&share_scene=1&sharer_language=fr&social_share_type=4&source=h5_m&timestamp=1754477359&tt_from=copy&u_code=ecf730ebbg5md0&ug_btm=b8727%2Cb0&user_id=7334072145071277089&utm_campaign=client_share&utm_medium=ios&utm_source=copy',
+      href: 'https://www.tiktok.com/@gilson.coach',
       color: 'hover:!bg-black hover:!border-black',
       bgColor: 'bg-black'
     },
@@ -179,7 +179,7 @@ export const WhatsAppFloat = ({
  * Pattern: Composite + Configuration
  */
 export const SocialMediaSection = ({ 
-  title = "💬 Réseaux Sociaux",
+  title = "💬 Réseaux sociaux",
   description = "Suivez mes conseils et découvrez les transformations de mes clients",
   platforms = ['facebook', 'tiktok', 'instagram', 'whatsapp'],
   variant = 'default',

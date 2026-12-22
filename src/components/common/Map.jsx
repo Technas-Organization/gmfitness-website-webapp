@@ -191,10 +191,10 @@ export const Map = memo(({ className = '', height = '400px' }) => {
               {t('map.travel.title', 'Zone de déplacement')}
             </h4>
             <p className="text-sm text-blue-800 dark:text-blue-400 mb-3">
-              Je me déplace dans toute la Côte d'Azur pour les séances à domicile. Basé à Mouans-Sartoux (06370), zone de couverture étendue jusqu'à Cannes.
+              Je me déplace dans toute la Côte d'Azur pour les séances à domicile. Basé à Mouans-Sartoux (06370), de Grasse à Nice.
             </p>
             <div className="flex flex-wrap gap-2">
-              {['Mouans-Sartoux', 'Cannes', 'Grasse', 'Valbonne', 'Sophia Antipolis', 'Mougins', 'Antibes', 'Juan-les-Pins'].map((city) => (
+              {['Mouans-Sartoux', 'Cannes', 'Grasse', 'Valbonne', 'Sophia Antipolis', 'Mougins', 'Antibes', 'Juan-les-Pins', 'Villeneuve-Loubet', 'Saint-Laurent-du-Var', 'Nice'].map((city) => (
                 <span key={city} className="px-2 py-1 bg-blue-100 dark:bg-blue-800 text-blue-800 dark:text-blue-200 text-xs rounded-full">
                   {city}
                 </span>

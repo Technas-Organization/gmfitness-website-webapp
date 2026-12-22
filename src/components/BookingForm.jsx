@@ -192,13 +192,13 @@ export default function BookingForm() {
                     Quels sont vos tarifs ?
                   </h4>
                   <p className="text-sm text-gray-600 dark:text-gray-300 mt-1">
-                    Tarifs séances individuelles, forfaits, réductions...
+                    Tarifs selon la fréquence, crédit d'impôt...
                   </p>
                 </div>
               </div>
               <div className="flex flex-wrap gap-2">
                 <a
-                  href="https://wa.me/33617043599?text=Bonjour Gilson ! J'aimerais connaître vos tarifs pour les séances de coaching individuel. Avez-vous des forfaits avantageux ? Merci !"
+                  href="https://wa.me/33617043599?text=Bonjour Gilson ! J'aimerais connaître vos tarifs pour les séances de coaching individuel. Combien coûte une séance après crédit d'impôt ? Merci !"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center px-3 py-2 bg-green-500 hover:bg-green-600 text-white rounded-lg text-xs font-medium transition-colors"
@@ -206,7 +206,7 @@ export default function BookingForm() {
                   📱 WhatsApp
                 </a>
                 <a
-                  href="mailto:gilson.mendes-landim@hotmail.com?subject=Demande de tarifs&body=Bonjour Gilson,%0D%0A%0D%0AJ'aimerais connaître vos tarifs pour les séances de coaching individuel.%0D%0A%0D%0AAvez-vous des forfaits avantageux ?%0D%0A%0D%0AMerci !%0D%0A"
+                  href="mailto:gilson.mendes-landim@hotmail.com?subject=Demande de tarifs&body=Bonjour Gilson,%0D%0A%0D%0AJ'aimerais connaître vos tarifs pour les séances de coaching individuel.%0D%0A%0D%0ACombien coûte une séance après crédit d'impôt ?%0D%0A%0D%0AMerci !%0D%0A"
                   className="flex items-center px-3 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg text-xs font-medium transition-colors"
                 >
                   ✉️ Email

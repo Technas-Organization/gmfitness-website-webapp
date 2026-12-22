@@ -183,7 +183,7 @@ const Contact = () => {
       icon: "📱",
       title: "Instagram",
       content: [
-        "@gilsonmendes_coach",
+        "@gilson_mendes_coach_sportif",
         "Conseils quotidiens",
         "Transformations clients"
       ]
@@ -222,7 +222,7 @@ const Contact = () => {
             viewport={{ once: true }}
           >
             <h3 className="text-xl lg:text-2xl font-bold text-gray-900 dark:text-white mb-4 lg:mb-6">
-              Séance Découverte Gratuite
+              Séance découverte gratuite
             </h3>
             
             <form onSubmit={handleSubmit} className="space-y-4 lg:space-y-6">
@@ -397,7 +397,7 @@ const Contact = () => {
             viewport={{ once: true }}
           >
             <h3 className="text-xl lg:text-2xl font-bold text-gray-900 dark:text-white mb-4 lg:mb-6">
-              Informations de Contact
+              Informations de contact
             </h3>
 
             <div className="grid gap-4 lg:gap-6">
@@ -432,7 +432,7 @@ const Contact = () => {
             </div>
 
             <div className="bg-white dark:bg-gray-700 rounded-2xl p-6">
-              <h4 className="font-bold text-gray-900 dark:text-white mb-4">Réseaux Sociaux</h4>
+              <h4 className="font-bold text-gray-900 dark:text-white mb-4">Réseaux sociaux</h4>
               <p className="text-gray-600 dark:text-gray-300 mb-4">
                 Suivez mes conseils et découvrez les transformations de mes clients
               </p>

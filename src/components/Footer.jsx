@@ -63,10 +63,10 @@ const Footer = () => {
       { name: t('footer.navigation.testimonials'), href: "#testimonials" }
     ],
     legal: [
-      { name: t('footer.legal.terms'), href: "#" },
-      { name: t('footer.legal.conditions'), href: "#" },
-      { name: t('footer.legal.privacy'), href: "#" },
-      { name: t('footer.legal.cookies'), href: "#" }
+      { name: t('footer.legal.terms'), href: "mentions-legales.html#mentions" },
+      { name: t('footer.legal.conditions'), href: "mentions-legales.html#conditions" },
+      { name: t('footer.legal.privacy'), href: "mentions-legales.html#confidentialite" },
+      { name: t('footer.legal.cookies'), href: "mentions-legales.html#cookies" }
     ]
   };
 
@@ -165,7 +165,7 @@ const Footer = () => {
               viewport={{ once: true }}
               className="space-y-4 lg:col-span-1"
             >
-              <h4 className="text-lg font-semibold mb-6 text-white">Restez Connecté</h4>
+              <h4 className="text-lg font-semibold mb-6 text-white">Restez connecté</h4>
               
               <div className="mb-6">
                 <p className="text-gray-300 mb-4 text-sm">
@@ -227,7 +227,7 @@ const Footer = () => {
                         whileTap={{ scale: 0.98 }}
                       >
                         <span className="mr-2">📧</span>
-                        S'inscrire à la Newsletter
+                        S'inscrire à la newsletter
                       </motion.button>
 
                       {/* Hidden Fields */}
